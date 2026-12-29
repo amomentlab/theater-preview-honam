@@ -1,0 +1,369 @@
+{
+ "id": "gjart_small",
+ "name": "광주예술의전당 소극장",
+ "glb": "venues/gjart_small/gjart_small.glb",
+ "region": "광주 북구",
+ "kind": "blackbox",
+ "seats_spec": 464,
+ "seats_built": 464,
+ "fixtures_built": 0,
+ "info": "광주예술의전당 소극장 — 조사(spec.json) 기반 자동 생성. 좌석 464석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.2,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -6.0
+ ],
+ "dims": {
+  "name": "광주예술의전당 소극장",
+  "stageW": 18.0,
+  "stageD": 12.0,
+  "stageH": 0.8,
+  "apronD": 0.0,
+  "proW": 18.0,
+  "proH": 13.0,
+  "houseW": 37.0,
+  "houseD": 17.5,
+  "ceilH": 13.0,
+  "roomD": 12.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 11.0,
+ "hang_h": 11.8,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 49,
+ "sources": [
+  "refs/gjart_좌석배치도_소극장.png",
+  "refs/gjart_무대기계_광주예술의전당 소극장 무대기계 설비목록.hwp",
+  "refs/gjart_도면_광주예술의전당 소극장 도면.dwg (열지 못함)"
+ ],
+ "build_log": [
+  "좌석 생성 464석 (spec seats_total=464)",
+  "라인셋 21개 (배튼 높이 [가정] 9.0m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Apron Light Batten",
+   "kind": "light",
+   "z": -0.3,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Border Light Batten",
+   "kind": "light",
+   "z": -2.5,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Suspension Light Batten",
+   "kind": "light",
+   "z": -3.05,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 Border Light Batten",
+   "kind": "light",
+   "z": -5.8,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 Suspension Light Batten",
+   "kind": "light",
+   "z": -6.35,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.3 Border Light Batten",
+   "kind": "light",
+   "z": -8.55,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.3 Suspension Light Batten",
+   "kind": "light",
+   "z": -9.1,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Horizont Light Batten",
+   "kind": "light",
+   "z": -10.2,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 위 조명(가정)",
+   "kind": "light",
+   "z": 5.0,
+   "y": 12.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Set Batten",
+   "kind": "fly",
+   "z": -0.85,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Contour Curtain",
+   "kind": "fly",
+   "z": -1.4,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.1 Draw Curtain",
+   "kind": "fly",
+   "z": -1.95,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Set Batten",
+   "kind": "fly",
+   "z": -3.6,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.3 Set Batten",
+   "kind": "fly",
+   "z": -4.15,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Draw Curtain",
+   "kind": "fly",
+   "z": -4.7,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Screen",
+   "kind": "fly",
+   "z": -5.25,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.4 Set Batten",
+   "kind": "fly",
+   "z": -6.9,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.5 Set Batten",
+   "kind": "fly",
+   "z": -7.45,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.3 Draw Curtain",
+   "kind": "fly",
+   "z": -8.0,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.6 Set Batten",
+   "kind": "fly",
+   "z": -9.65,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.7 Set Batten",
+   "kind": "fly",
+   "z": -10.75,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Horizont Curtain",
+   "kind": "fly",
+   "z": -11.3,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -12.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

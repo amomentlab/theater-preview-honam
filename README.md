@@ -53,25 +53,29 @@
 정적 파일이다. 아무 정적 호스팅(GitHub Pages 등)에 폴더째 올리거나, 로컬에서 `열기.command`(맥) 또는
 `python3 -m http.server` 후 `http://localhost:8000/index.html`. (GLB 를 읽으므로 `file://` 로 직접 열면 극장 모델이 안 뜬다)
 
-## 극장 (46곳 — 광주 8 · 전북 23 · 전남 15)
+## 극장 (60곳 — 광주 11 · 전북 26 · 전남 23)
 좌석 = 모델 좌석(공식 좌석) · 가정 = 공개 자료에 없어 [가정]으로 둔 값의 수 · 조사 노트 `venues/<id>/조사.md`. 공개 도면·기술자료·사진으로 세운 것이라 실제와 다를 수 있다 — 대관 전 극장 기술팀과 확인한다.
 다른 지역: [서울·경기·인천](https://amomentlab.github.io/theater-preview/) · [강원·충청](https://amomentlab.github.io/theater-preview-gangwon-chungcheong/) · [대구·경상·부산·울산](https://amomentlab.github.io/theater-preview-yeongnam/) · [제주](https://amomentlab.github.io/theater-preview-jeju/)
 
-### 광주 (8곳)
+### 광주 (11곳)
 - 광산문화예술회관 공연장 (Gwangsan Culture & Art Center Theater) · 광산구 — 좌석 548석(공식 548) · 가정 13건 · `gwangsan_arts`
+- 광주남구문화예술회관 공연장 · 남구 — 좌석 366석(공식 366) · 가정 38건 · `gj_namgu_arts`
 - 빛고을시민문화관 공연장 (Bitgoeul Citizen Cultural Center Theater) · 남구 — 좌석 715석(공식 715) · 가정 14건 · `bitgoeul_civic`
 - 국립아시아문화전당 극장3 (ACC Theater 3, 시민이용 소극장) · 동구 — 좌석 248석(공식 248) · 가정 2건 · `acc_theater3`
 - 국립아시아문화전당 예술극장 극장2 (ACC Theater 2) · 동구 — 좌석 512석(공식 512) · 가정 7건 · `acc_theater2`
 - 광주 북구문화센터 공연장 (Buk-gu Culture Center Concert Hall) · 북구 — 좌석 360석(공식 360) · 가정 7건 · `gj_bukgu_culture`
 - 광주예술의전당 대극장 (Gwangju Arts Center Grand Theater) · 북구 — 좌석 1501석(공식 1501) · 가정 75건 · `gjart_grand`
+- 광주예술의전당 소극장 · 북구 — 좌석 464석(공식 464) · 가정 49건 · `gjart_small`
 - 5·18기념문화센터 민주홀 (May 18 Memorial Culture Center Minju Hall) · 서구 — 좌석 793석(공식 793) · 가정 28건 · `may518_minju`
 - 광주학생교육문화회관 공연장 (Gwangju Student Education & Culture Center Hall) · 서구 — 좌석 501석(공식 501) · 가정 24건 · `gecs_hall`
+- 서빛마루문화예술회관 공연장 · 서구 — 좌석 300석(공식 300) · 가정 10건 · `seobit_maru`
 
-### 전북 (23곳)
+### 전북 (26곳)
 - 고창문화의전당 대극장 (Gochang Culture Center Grand Hall) · 고창군 — 좌석 633석(공식 633) · 가정 8건 · `gochang_culture_grand`
 - 군산예술의전당 대공연장 (Gunsan Arts Center Grand Theater) · 군산시 — 좌석 1200석(공식 1200) · 가정 47건 · `gunsan_arts_grand`
 - 군산예술의전당 소공연장 (Gunsan Arts Center Small Theater) · 군산시 — 좌석 450석(공식 450) · 가정 33건 · `gunsan_arts_small`
 - 김제문화예술회관 대공연장 (Gimje Culture & Art Center Grand Hall) · 김제시 — 좌석 495석(공식 495) · 가정 9건 · `gimje_arts_grand`
+- 김제문화예술회관 소공연장 · 김제시 — 좌석 230석(공식 230) · 가정 18건 · `gimje_arts_small`
 - 국립민속국악원 예원당 (National Gugak Center Namwon, Yewondang) · 남원시 — 좌석 539석(공식 532) · 가정 5건 · `namwon_gugak_yewondang`
 - 국립민속국악원 예음헌 (National Gugak Center Namwon, Yeeumheon) · 남원시 — 좌석 88석(공식 88) · 가정 8건 · `namwon_gugak_yeeumheon`
 - 춘향문화예술회관 대극장 (Chunhyang Culture & Art Center Grand Hall) · 남원시 — 좌석 704석(공식 704) · 가정 11건 · `namwon_chunhyang_grand`
@@ -91,23 +95,33 @@
 - 한국소리문화의전당 명인홀 (Sori Arts Center of Jeollabuk-do, Myeongin Hall) · 전주시 — 좌석 206석(공식 206) · 가정 16건 · `sori_myeongin`
 - 한국소리문화의전당 모악당 (Sori Arts Center of Jeollabuk-do, Moak Hall) · 전주시 — 좌석 2037석(공식 2037) · 가정 9건 · `sori_moak`
 - 한국소리문화의전당 연지홀 (Sori Arts Center of Jeollabuk-do, Yeonji Hall) · 전주시 — 좌석 666석(공식 666) · 가정 33건 · `sori_yeonji`
+- 정읍 연지아트홀 · 정읍시 — 좌석 199석(공식 199) · 가정 24건 · `jeongeup_yeonji`
+- 정읍사예술회관 공연장 · 정읍시 — 좌석 596석(공식 596) · 가정 29건 · `jeongeup_arts`
 
-### 전남 (15곳)
+### 전남 (23곳)
 - 강진아트홀 대공연장 (Gangjin Art Hall Grand Hall) · 강진군 — 좌석 704석(공식 704) · 가정 13건 · `gangjin_arthall`
 - 고흥문화회관 동초 김연수실 (Goheung Culture Center Kim Yeon-su Hall) · 고흥군 — 좌석 574석(공식 574) · 가정 30건 · `goheung_kimyeonsu`
 - 곡성레저문화센터 동악아트홀 (Gokseong Leisure & Cultural Center Dongak Arts Hall) · 곡성군 — 좌석 420석(공식 420) · 가정 20건 · `gokseong_dongak`
 - 광양시문화예술회관 대공연장 (Gwangyang Culture & Art Center Grand Hall) · 광양시 — 좌석 484석(공식 484) · 가정 12건 · `gwangyang_arts_grand`
 - 광양시문화예술회관 소공연장 (Gwangyang Culture & Art Center Small Hall) · 광양시 — 좌석 189석(공식 189) · 가정 10건 · `gwangyang_arts_small`
+- 나주문화예술회관 · 나주시 — 좌석 541석(공식 541) · 가정 22건 · `naju_arts`
 - 목포문화예술회관 공연장 (Mokpo Culture & Arts Center Performance Hall) · 목포시 — 좌석 629석(공식 629) · 가정 12건 · `mokpo_arts_hall`
 - 목포시민문화체육센터 대공연장 (Mokpo Citizen Culture & Sports Center Main Hall) · 목포시 — 좌석 1203석(공식 1207) · 가정 16건 · `mokpo_civic_sports_grand`
+- 목포시민문화체육센터 소공연장 · 목포시 — 좌석 394석(공식 394) · 가정 31건 · `mokpo_civic_small`
 - 남도소리울림터 공연장 (Namdo Sori Ullimteo Theater) · 무안군 — 좌석 558석(공식 558) · 가정 11건 · `namdo_sori_ullimteo`
 - 보성군문화예술회관 공연장 (Boseong Arts Center Theater) · 보성군 — 좌석 498석(공식 502) · 가정 9건 · `boseong_arts`
-- 순천문화예술회관 대극장 (Suncheon Culture & Arts Center Grand Theater) · 순천시 — 좌석 920석(공식 926) · 가정 19건 · `suncheon_arts_grand`
+- 순천문화예술회관 대극장 (Suncheon Culture & Arts Center Grand Theater) · 순천시 — 좌석 914석(공식 926) · 가정 21건 · `suncheon_arts_grand`
+- 순천문화예술회관 소극장 · 순천시 — 좌석 152석(공식 152) · 가정 8건 · `suncheon_arts_small`
 - GS칼텍스 예울마루 대극장 (GS Caltex Yeulmaru Grand Theater) · 여수시 — 좌석 1021석(공식 1021) · 가정 8건 · `yeulmaru_grand`
 - GS칼텍스 예울마루 소극장 (GS Caltex Yeulmaru Small Theater) · 여수시 — 좌석 302석(공식 302) · 가정 4건 · `yeulmaru_small`
+- 전남학생교육문화회관 공연장 · 여수시 — 좌석 346석(공식 346) · 가정 38건 · `jsecc_hall`
 - 영광예술의전당 대공연장 (Yeonggwang Culture & Arts Center Grand Hall) · 영광군 — 좌석 579석(공식 579) · 가정 14건 · `yeonggwang_arts_grand`
 - 장흥문화예술회관 대공연장 (Jangheung Culture & Arts Center Grand Hall) · 장흥군 — 좌석 496석(공식 496) · 가정 9건 · `jangheung_arts_grand`
+- 국립남도국악원 진악당 · 진도군 — 좌석 504석(공식 504) · 가정 16건 · `namdo_gugak_jinak`
+- 진도향토문화회관 대공연장 · 진도군 — 좌석 602석(공식 602) · 가정 40건 · `jindo_hyangto_grand`
 - 해남문화예술회관 대공연장 (Haenam Culture & Art Center Grand Hall) · 해남군 — 좌석 698석(공식 700) · 가정 23건 · `haenam_arts_grand`
+- 화순 하니움 문화스포츠센터 만연홀 · 화순군 — 좌석 160석(공식 160) · 가정 31건 · `hwasun_hanium_manyeon`
+- 화순 하니움 문화스포츠센터 적벽실 · 화순군 — 좌석 717석(공식 715) · 가정 27건 · `hwasun_hanium`
 
 
 ## ⚠️ 고지

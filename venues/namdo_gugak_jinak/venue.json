@@ -1,0 +1,630 @@
+{
+ "id": "namdo_gugak_jinak",
+ "name": "국립남도국악원 진악당",
+ "glb": "venues/namdo_gugak_jinak/namdo_gugak_jinak.glb",
+ "region": "전남 진도군",
+ "kind": "proscenium",
+ "seats_spec": 504,
+ "seats_built": 504,
+ "fixtures_built": 0,
+ "info": "국립남도국악원 진악당 — 조사(spec.json) 기반 자동 생성. 좌석 504석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 240대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.9,
+ "screen": [
+  0,
+  2.471,
+  -7.0
+ ],
+ "dims": {
+  "name": "국립남도국악원 진악당",
+  "stageW": 35.0,
+  "stageD": 14.0,
+  "stageH": 0.87,
+  "apronD": 5.2,
+  "proW": 14.0,
+  "proH": 8.0,
+  "houseW": 22.0,
+  "houseD": 18.6,
+  "ceilH": 15.5,
+  "stageX": [
+   -13.0,
+   22.0
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 240,
+ "fit_depth": null,
+ "grid_h": 21.0,
+ "hang_h": 21.87,
+ "assumed_keys": [
+  "hang",
+  "proWall"
+ ],
+ "assumption_count": 16,
+ "sources": [
+  "refs/site_기술자료.pdf",
+  "refs/site_좌석배치도.jpg",
+  "refs/진악당 단면도('19. 8.).pdf",
+  "refs/진악당 평면도('19. 8.).pdf",
+  "refs/진악당 무대시설물 현황(홈페이지).hwp",
+  "refs/site_대관료 안내.pdf"
+ ],
+ "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -13.0 ~ 22.0 (프로시니엄 14.0 + 하수 6.0 / 상수 15.0)",
+  "좌석 생성 504석 (spec seats_total=504)",
+  "라인셋 37개 (배튼 높이 [가정] 10.07m)",
+  "[가정] NO.1 조명봉 높이 없음 → 10.07m",
+  "[가정] NO.2 조명봉 높이 없음 → 10.07m",
+  "[가정] NO.3 조명봉 높이 없음 → 10.07m",
+  "[가정] NO.4 조명봉 높이 없음 → 10.07m",
+  "[가정] 하늘막 상단 조명 높이 없음 → 10.07m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 240"
+ ],
+ "rig": [
+  {
+   "name": "앞무대 조명봉",
+   "kind": "light",
+   "z": 0.46,
+   "y": 14.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 조명봉",
+   "kind": "light",
+   "z": -1.875,
+   "y": 10.071,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 조명봉",
+   "kind": "light",
+   "z": -5.08,
+   "y": 10.071,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 조명봉",
+   "kind": "light",
+   "z": -8.365,
+   "y": 10.071,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 조명봉",
+   "kind": "light",
+   "z": -10.635,
+   "y": 10.071,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막 상단 조명",
+   "kind": "light",
+   "z": -11.08,
+   "y": 10.071,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명 1 (NO1. CEILING)",
+   "kind": "light",
+   "z": 8.0,
+   "y": 14.5,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명 2 (NO2. CEILING)",
+   "kind": "light",
+   "z": 13.0,
+   "y": 14.5,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막",
+   "kind": "fly",
+   "z": -0.04,
+   "y": 10.071,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "면막",
+   "kind": "fly",
+   "z": -0.29,
+   "y": 10.071,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.0 장치봉",
+   "kind": "fly",
+   "z": -0.455,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 장치봉",
+   "kind": "fly",
+   "z": -0.62,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 다리막",
+   "kind": "fly",
+   "z": -0.97,
+   "y": 10.071,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 장치봉",
+   "kind": "fly",
+   "z": -1.42,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 장치봉",
+   "kind": "fly",
+   "z": -2.275,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 장치봉",
+   "kind": "fly",
+   "z": -2.685,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.5 장치봉",
+   "kind": "fly",
+   "z": -3.16,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.6 장치봉",
+   "kind": "fly",
+   "z": -3.6,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 다리막",
+   "kind": "fly",
+   "z": -3.955,
+   "y": 10.071,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.7 장치봉",
+   "kind": "fly",
+   "z": -4.36,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.8 장치봉",
+   "kind": "fly",
+   "z": -4.61,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.9 장치봉",
+   "kind": "fly",
+   "z": -5.82,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.10 장치봉",
+   "kind": "fly",
+   "z": -6.4,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 다리막",
+   "kind": "fly",
+   "z": -6.91,
+   "y": 10.071,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.11 장치봉",
+   "kind": "fly",
+   "z": -7.335,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.12 장치봉",
+   "kind": "fly",
+   "z": -7.79,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.13 장치봉",
+   "kind": "fly",
+   "z": -8.715,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.14 장치봉",
+   "kind": "fly",
+   "z": -9.025,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.15 장치봉",
+   "kind": "fly",
+   "z": -9.655,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 다리막",
+   "kind": "fly",
+   "z": -10.225,
+   "y": 10.071,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.16 장치봉",
+   "kind": "fly",
+   "z": -11.46,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.17 장치봉",
+   "kind": "fly",
+   "z": -12.0,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.18 장치봉",
+   "kind": "fly",
+   "z": -12.175,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.19 장치봉",
+   "kind": "fly",
+   "z": -12.465,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.20 장치봉(누리집)",
+   "kind": "fly",
+   "z": -12.615,
+   "y": 10.071,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.21 영사막",
+   "kind": "fly",
+   "z": -12.765,
+   "y": 10.071,
+   "x0": -8.75,
+   "x1": 8.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.22 장치봉",
+   "kind": "fly",
+   "z": -13.9,
+   "y": 10.071,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -14.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 15.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "NO.1 다리막",
+   "NO.2 다리막",
+   "NO.3 다리막",
+   "NO.4 다리막"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "PAR64 CP62",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "ARTISTE PICASSO LED SPOT",
+   "c": 52,
+   "k": ""
+  },
+  {
+   "t": "ROBE ESPRIT LED SPOT",
+   "c": 60,
+   "k": ""
+  },
+  {
+   "t": "AYRTON ZONDA 9FX LED WASH",
+   "c": 32,
+   "k": ""
+  },
+  {
+   "t": "SL BAR 640 LED",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "ZOOM ELLIPSOID HPL 750W",
+   "c": 42,
+   "k": ""
+  },
+  {
+   "t": "S-4 ELLIPSOID HPL 750W",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "ADB BE/DS205",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ROBE FORTE LED SPOT (팔로우)",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

@@ -5,9 +5,9 @@
  "region": "전남 순천시",
  "kind": "proscenium",
  "seats_spec": 926,
- "seats_built": 920,
+ "seats_built": 914,
  "fixtures_built": 0,
- "info": "순천문화예술회관 대극장 (Suncheon Culture & Arts Center Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 920석. ⚠️ 실측 아님.",
+ "info": "순천문화예술회관 대극장 (Suncheon Culture & Arts Center Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 914석. ⚠️ 실측 아님.",
  "light_note": "조명: 보유 386대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
  "floor": "^(바닥|단_)",
  "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
@@ -115,7 +115,7 @@
   "hang",
   "proWall"
  ],
- "assumption_count": 19,
+ "assumption_count": 21,
  "sources": [
   "refs/kocacadb_report_ALL.json (한문연 극장기술정보DB 2026-004)",
   "refs/kocacadb_filePutCrossSect_SUNCHEON-G-S.pdf (단면 — 벡터 좌표 판독: 영점선 1401px·무대탑 뒷벽 1859px = 15,700mm → 34.28mm/px; 1층 바닥은 단 없는 경사면 z 3.89(−1.293) → 17.71(−0.155) [판독], kocacadb 객석바닥 −1,160)",
@@ -124,7 +124,7 @@
  ],
  "build_log": [
   "무대 벽 = 날개 값(walls_from_wings): x -24.51 ~ 14.41 (프로시니엄 17.364 + 하수 15.831 / 상수 5.733)",
-  "좌석 생성 920석 (spec seats_total=926)",
+  "좌석 생성 914석 (spec seats_total=926)",
   "라인셋 31개 (배튼 높이 [가정] 11.06m)",
   "[가정] 보더라이트 1 + 머리막 1(#1 Border Light + #1 House Border) 높이 없음 → 11.06m",
   "[가정] 조명봉 1(#1 Light Batten) 높이 없음 → 11.06m",

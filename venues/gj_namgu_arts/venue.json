@@ -1,0 +1,246 @@
+{
+ "id": "gj_namgu_arts",
+ "name": "광주남구문화예술회관 공연장",
+ "glb": "venues/gj_namgu_arts/gj_namgu_arts.glb",
+ "region": "광주 남구",
+ "kind": "proscenium",
+ "seats_spec": 366,
+ "seats_built": 366,
+ "fixtures_built": 0,
+ "info": "광주남구문화예술회관 공연장 — 조사(spec.json) 기반 자동 생성. 좌석 366석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.5,
+  -5.0
+ ],
+ "dims": {
+  "name": "광주남구문화예술회관 공연장",
+  "stageW": 18.0,
+  "stageD": 10.0,
+  "stageH": 0.9,
+  "apronD": 0.0,
+  "proW": 12.0,
+  "proH": 7.0,
+  "houseW": 19.0,
+  "houseD": 20.0,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 13.0,
+ "hang_h": 13.9,
+ "assumed_keys": [
+  "hang",
+  "proWall"
+ ],
+ "assumption_count": 38,
+ "sources": [
+  "refs/site_남구문화예술회관좌석배치도.png",
+  "refs/site_문예회관소개.png (외관)"
+ ],
+ "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -9.0 ~ 9.0 (프로시니엄 12.0 + 하수 3.0 / 상수 3.0)",
+  "좌석 생성 366석 (spec seats_total=366)",
+  "라인셋 7개 (배튼 높이 [가정] 9.1m)",
+  "[가정] 조명 배튼 1 높이 없음 → 9.1m",
+  "[가정] 조명 배튼 2 높이 없음 → 9.1m",
+  "[가정] 조명 배튼 3 높이 없음 → 9.1m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "조명 배튼 1",
+   "kind": "light",
+   "z": -1.7,
+   "y": 9.1,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명 배튼 2",
+   "kind": "light",
+   "z": -4.3,
+   "y": 9.1,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명 배튼 3",
+   "kind": "light",
+   "z": -6.9,
+   "y": 9.1,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명",
+   "kind": "light",
+   "z": 6.0,
+   "y": 8.4,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "현수막",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 9.1,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -3.0,
+   "y": 9.1,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -5.6,
+   "y": 9.1,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배경막",
+   "kind": "fly",
+   "z": -8.2,
+   "y": 9.1,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}
