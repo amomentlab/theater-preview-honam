@@ -1,0 +1,488 @@
+{
+ "id": "gimje_arts_grand",
+ "name": "김제문화예술회관 대공연장 (Gimje Culture & Art Center Grand Hall)",
+ "glb": "venues/gimje_arts_grand/gimje_arts_grand.glb",
+ "region": "전북 김제시",
+ "kind": "proscenium",
+ "seats_spec": 495,
+ "seats_built": 495,
+ "fixtures_built": 0,
+ "info": "김제문화예술회관 대공연장 (Gimje Culture & Art Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 495석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 388대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.4,
+ "screen": [
+  0,
+  2.16,
+  -5.49
+ ],
+ "dims": {
+  "name": "김제문화예술회관 대공연장 (Gimje Culture & Art Center Grand Hall)",
+  "stageW": 24.55,
+  "stageD": 10.98,
+  "stageH": 0.56,
+  "apronD": 1.12,
+  "proW": 13.79,
+  "proH": 6.96,
+  "houseW": 22.5,
+  "houseD": 23.5,
+  "ceilH": 12.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 388,
+ "fit_depth": 9.96,
+ "grid_h": 16.04,
+ "hang_h": 15.69,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 9,
+ "sources": [
+  "refs/kocacadb_report_ALL.json",
+  "refs/kocacadb_filePutCrossSect_GJG-S.pdf (A2 1/100 을 A3 에 → 19.8pt/m: 피트 앞끝 x671.9 ~ 무대탑 뒷벽 x979.2 = keyList 4,550+10,980 [계산], 영점선 x761.5 = 무대 바닥선 끊김점 x761.2 와 맞음)",
+  "refs/kocacadb_filePutFloorplan_GJG-G.pdf (같은 축척, 영점선 y488)",
+  "refs/kocacadb_MfilePutPDF_diagram-gimje.pdf",
+  "조사표_jeonbuk.md #42"
+ ],
+ "build_log": [
+  "피트 13.79×3.43 아래 2.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 495석 (spec seats_total=495)",
+  "라인셋 22개 (배튼 높이 [가정] 8.72m)",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 388"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -2.03,
+   "y": 15.69,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -4.57,
+   "y": 15.69,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -7.215,
+   "y": 15.69,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명(Upper CYC. Light) + 머리막(House Border)",
+   "kind": "light",
+   "z": -8.11,
+   "y": 15.69,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "모양막(Contour Curtain)",
+   "kind": "fly",
+   "z": -0.22,
+   "y": 8.72,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -0.67,
+   "y": 8.72,
+   "x0": -8.75,
+   "x1": 8.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -0.996,
+   "y": 8.72,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -1.58,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -2.91,
+   "y": 8.72,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -3.09,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -3.47,
+   "y": 8.72,
+   "x0": -8.75,
+   "x1": 8.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -4.18,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -5.08,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -5.93,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -6.23,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -7.62,
+   "y": 8.72,
+   "x0": -8.75,
+   "x1": 8.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후면음향반사판(Acoustical Shell-Back Wall)",
+   "kind": "fly",
+   "z": -8.93,
+   "y": 8.72,
+   "x0": -6.7,
+   "x1": 6.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -9.3,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -9.6,
+   "y": 8.72,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -9.96,
+   "y": 8.72,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.96,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.405,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.355,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight ARRI / L10-C 510W",
+   "c": 20,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel Spotlight Selecon / Rama Fresnel 1200W",
+   "c": 62,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC / Source Four 750W",
+   "c": 44,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Martin / ELP-WW 270W",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Martin / ELP-CL 250W",
+   "c": 2,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ETC / Source Four Zoom 750W",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Selecon / Pacific Zoomspot 1000W",
+   "c": 34,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light - 500W",
+   "c": 32,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light Martin / MAC Quantum Profile 750W",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "Moving Light PR Lighting / XLED 3019 400W",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Moving Light PR Lighting / XR 330 Beam 430W",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Moving Light SharpySL BEAM -W",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "PAR Light - / PAR64 CP61 1000W",
+   "c": 10,
+   "k": "par"
+  },
+  {
+   "t": "PAR Light - / PAR64 CP62 1000W",
+   "c": 40,
+   "k": "par"
+  },
+  {
+   "t": "PAR Light - / 4 Lite Bank 1000W",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "Fog Machine Rosco / Delta 6000 1500W",
+   "c": 3,
+   "k": "haze"
+  },
+  {
+   "t": "Dry ice Machine - 3000W",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "Iris ETC / Source Four -W",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "Iris Selecon / Pacific Zoomspot -W",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "Boom & Stand - -W",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "1:1 - -W",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "1:2 - -W",
+   "c": 20,
+   "k": ""
+  }
+ ]
+}

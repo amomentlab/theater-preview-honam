@@ -1,0 +1,424 @@
+{
+ "id": "jangheung_arts_grand",
+ "name": "장흥문화예술회관 대공연장 (Jangheung Culture & Arts Center Grand Hall)",
+ "glb": "venues/jangheung_arts_grand/jangheung_arts_grand.glb",
+ "region": "전남 장흥군",
+ "kind": "proscenium",
+ "seats_spec": 496,
+ "seats_built": 496,
+ "fixtures_built": 0,
+ "info": "장흥문화예술회관 대공연장 (Jangheung Culture & Arts Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 496석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 112대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.4,
+ "screen": [
+  0,
+  2.425,
+  -5.94
+ ],
+ "dims": {
+  "name": "장흥문화예술회관 대공연장 (Jangheung Culture & Arts Center Grand Hall)",
+  "stageW": 23.74,
+  "stageD": 11.88,
+  "stageH": 0.82,
+  "apronD": 2.52,
+  "proW": 13.7,
+  "proH": 7.89,
+  "houseW": 20.0,
+  "houseD": 18.48,
+  "ceilH": 12.0,
+  "stageX": [
+   -14.1,
+   11.85
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 112,
+ "fit_depth": 11.0,
+ "grid_h": 19.7,
+ "hang_h": 16.32,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 9,
+ "sources": [
+  "refs/kocacadb_report_ALL.json (한문연 극장기술정보DB theaId 2013-014)",
+  "refs/kocacadb_filePutCrossSect_JANGHEUNG (S).pdf (단면 1/100, A1 쪽 실척 28.346pt/m — 무대 앞끝 x1244pt + kc 무대앞선 2.525m = 영점선 x1315.6pt [계산]; 쪽을 270° 돌려 래스터 윤곽으로 단 판독)",
+  "refs/kocacadb_filePutFloorplan_JANGHEUNG (G).pdf (평면 1/100 — 1층 맨 앞 1열만 그려짐: 약 8|16|8석, 무대 앞끝에서 약 3.1m 뒤)",
+  "refs/kocacadb_MfilePutPDF_diagram_jangheung.pdf",
+  "refs/kocacadb_filePutCAD_JANGHEUNG.dwg (LibreDWG 0.13.3 로 DXF 변환 가능 — 이번엔 PDF 로 충분해 안 씀)"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 23.74 (spec) · 날개 바깥 x -14.1 ~ 11.87 (프로시니엄 13.7 + 날개 7.25/5.0)",
+  "무대 벽 = 날개 값(walls_from_wings): x -14.1 ~ 11.85 (프로시니엄 13.7 + 하수 7.25 / 상수 5.0)",
+  "좌석 생성 496석 (spec seats_total=496)",
+  "라인셋 23개 (배튼 높이 [가정] 9.91m)",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 112"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -1.67,
+   "y": 16.32,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -4.3,
+   "y": 16.32,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -6.25,
+   "y": 16.32,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4(#4 Light Batten)",
+   "kind": "light",
+   "z": -8.26,
+   "y": 16.32,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "모양막(Countour Curtain)",
+   "kind": "fly",
+   "z": -0.28,
+   "y": 9.915,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -0.94,
+   "y": 9.915,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -1.2,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -2.8,
+   "y": 9.915,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -3.63,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -4.65,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -4.98,
+   "y": 9.915,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -5.0,
+   "y": 9.915,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -5.77,
+   "y": 9.915,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -6.78,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후면음향반사판(Acoustical Shell-Back Wall)",
+   "kind": "fly",
+   "z": -7.27,
+   "y": 9.915,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3(#3 Draw Cutain) + 머리막봉(House Border Batten)",
+   "kind": "fly",
+   "z": -7.78,
+   "y": 9.915,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -7.94,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -8.71,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -9.22,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -10.07,
+   "y": 9.915,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -10.1,
+   "y": 9.915,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.25,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano Convex Spotlight - 1000W",
+   "c": 17,
+   "k": ""
+  },
+  {
+   "t": "Fresnel Spotlight - 1000W",
+   "c": 66,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC / Source Four 750W",
+   "c": 15,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light - / Lower Horizont Flood 500W",
+   "c": 5,
+   "k": "cyc"
+  },
+  {
+   "t": "Follow Spotlight San-Ei / KSX-2000HTT-5(Xenon) 2000W",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "PAR Light - / PAR64 1000W",
+   "c": 8,
+   "k": "par"
+  }
+ ]
+}

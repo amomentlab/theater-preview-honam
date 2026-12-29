@@ -1,0 +1,570 @@
+{
+ "id": "boseong_arts",
+ "name": "보성군문화예술회관 공연장 (Boseong Arts Center Theater)",
+ "glb": "venues/boseong_arts/boseong_arts.glb",
+ "region": "전남 보성군",
+ "kind": "proscenium",
+ "seats_spec": 502,
+ "seats_built": 498,
+ "fixtures_built": 0,
+ "info": "보성군문화예술회관 공연장 (Boseong Arts Center Theater) — 조사(spec.json) 기반 자동 생성. 좌석 498석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 162대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.0,
+ "screen": [
+  0,
+  2.585,
+  -7.1365
+ ],
+ "dims": {
+  "name": "보성군문화예술회관 공연장 (Boseong Arts Center Theater)",
+  "stageW": 39.37,
+  "stageD": 14.27,
+  "stageH": 0.98,
+  "apronD": 1.14,
+  "proW": 13.89,
+  "proH": 9.53,
+  "houseW": 29.0,
+  "houseD": 19.67,
+  "ceilH": 11.6,
+  "stageX": [
+   -14.53,
+   24.84
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 162,
+ "fit_depth": 11.965,
+ "grid_h": 21.68,
+ "hang_h": 20.98,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 9,
+ "sources": [
+  "refs/kocacadb_report_ALL.json (한문연 극장기술정보DB 2026-011)",
+  "refs/kocacadb_filePutCrossSect_BOSEONG-T-S.pdf (단면 — 벡터 좌표 판독: 영점선 1392px·무대탑 뒷벽 1831px = 14,270mm → 32.51mm/px, 무대면 1401px; 맨 앞 단 −0.993 ≈ kocacadb 객석바닥 −985)",
+  "refs/kocacadb_filePutFloorplan_BOSEONG-T-G.pdf (평면 1/100 — 앞 3열만 그려짐; 옆 구역 기울기 15°·1열 중심 z 5.0 → 호 반지름 약 21.6m [판독])",
+  "refs/kocacadb_MfilePutPDF_diagram-Boseong.pdf (음향 계통도)",
+  "refs/boseong_홈피_좌석배치도.jpg (보성군문화예술회관 누리집 좌석배치도, A~P 16열·가나다 3구역)"
+ ],
+ "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -14.53 ~ 24.84 (프로시니엄 13.888 + 하수 7.586 / 상수 17.896)",
+  "좌석 생성 498석 (spec seats_total=502)",
+  "라인셋 32개 (배튼 높이 [가정] 11.71m)",
+  "[가정] 조명봉 1(#1 Light Batten) 높이 없음 → 11.71m",
+  "[가정] 조명봉 2(#2 Light Batten) 높이 없음 → 11.71m",
+  "[가정] 조명봉 3(#3 Light Batten) 높이 없음 → 11.71m",
+  "[가정] 조명봉 4(#4 Light Batten) 높이 없음 → 11.71m",
+  "[가정] 하늘막상단조명 + 머리막(Upper CYC. Light + House Border) 높이 없음 → 11.71m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 162"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 1.465,
+   "y": 11.1,
+   "x0": -5.51,
+   "x1": 5.51,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -1.205,
+   "y": 11.715,
+   "x0": -7.76,
+   "x1": 7.76,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -3.757,
+   "y": 11.715,
+   "x0": -7.76,
+   "x1": 7.76,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -5.895,
+   "y": 11.715,
+   "x0": -7.76,
+   "x1": 7.76,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4(#4 Light Batten)",
+   "kind": "light",
+   "z": -9.455,
+   "y": 11.715,
+   "x0": -7.76,
+   "x1": 7.76,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 + 머리막(Upper CYC. Light + House Border)",
+   "kind": "light",
+   "z": -10.5,
+   "y": 11.715,
+   "x0": -7.76,
+   "x1": 7.76,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막(Safety Curtain)",
+   "kind": "fly",
+   "z": -0.16,
+   "y": 11.715,
+   "x0": -8.115,
+   "x1": 8.115,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -0.735,
+   "y": 11.715,
+   "x0": -8.575,
+   "x1": 8.575,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -1.595,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -1.89,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -2.21,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -2.87,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -3.355,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -4.235,
+   "y": 11.715,
+   "x0": -8.675,
+   "x1": 8.675,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -4.54,
+   "y": 11.715,
+   "x0": -7.755,
+   "x1": 7.755,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -4.805,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -5.055,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -5.315,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -6.53,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -7.045,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9(#9 Set Batten)",
+   "kind": "fly",
+   "z": -7.36,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10(#10 Set Batten)",
+   "kind": "fly",
+   "z": -7.64,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -7.96,
+   "y": 11.715,
+   "x0": -8.69,
+   "x1": 8.69,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후면음향반사판(Acoustical Shell-Back Wall)",
+   "kind": "fly",
+   "z": -8.49,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11(#11 Set Batten)",
+   "kind": "fly",
+   "z": -8.905,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 12(#12 Set Batten)",
+   "kind": "fly",
+   "z": -10.005,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 13(#13 Set Batten)",
+   "kind": "fly",
+   "z": -10.86,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 14(#14 Set Batten)",
+   "kind": "fly",
+   "z": -11.24,
+   "y": 11.715,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 4(#4 Draw Curtain)",
+   "kind": "fly",
+   "z": -11.51,
+   "y": 11.715,
+   "x0": -8.675,
+   "x1": 8.675,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -11.965,
+   "y": 11.715,
+   "x0": -8.49,
+   "x1": 8.49,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "검정하늘막(Black Cyclorama)",
+   "kind": "fly",
+   "z": -12.18,
+   "y": 11.715,
+   "x0": -8.49,
+   "x1": 8.49,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.965,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.586,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 17.896,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight (Marumo / FQH 1500W)",
+   "c": 36,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS (ETC / Source Four 750W 26°)",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ERS (ETC / Source Four 750W 36°)",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom (ETC / Source Four Zoom 750W)",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom (ETC / Source Four Zoom 750W)",
+   "c": 32,
+   "k": "ers"
+  },
+  {
+   "t": "Follow Spotlight (Spotlight / Vedette 2500 CM HR 2500W)",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Follow Spotlight (Robert Juliat / Victor-1159 1800W)",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Hazer Machine (High End / F-100 1500W)",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Iris",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "GOBO Holder",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "Movable Light Tower",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "1:1",
+   "c": 10,
+   "k": ""
+  }
+ ]
+}

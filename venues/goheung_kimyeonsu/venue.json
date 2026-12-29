@@ -1,0 +1,271 @@
+{
+ "id": "goheung_kimyeonsu",
+ "name": "고흥문화회관 동초 김연수실 (Goheung Culture Center Kim Yeon-su Hall)",
+ "glb": "venues/goheung_kimyeonsu/goheung_kimyeonsu.glb",
+ "region": "전남 고흥군",
+ "kind": "proscenium",
+ "seats_spec": 574,
+ "seats_built": 574,
+ "fixtures_built": 0,
+ "info": "고흥문화회관 동초 김연수실 (Goheung Culture Center Kim Yeon-su Hall) — 조사(spec.json) 기반 자동 생성. 좌석 574석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -5.5
+ ],
+ "dims": {
+  "name": "고흥문화회관 동초 김연수실 (Goheung Culture Center Kim Yeon-su Hall)",
+  "stageW": 22.0,
+  "stageD": 11.0,
+  "stageH": 0.8,
+  "apronD": 2.0,
+  "proW": 14.0,
+  "proH": 8.0,
+  "houseW": 20.0,
+  "houseD": 19.0,
+  "ceilH": 11.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 16.0,
+ "hang_h": 14.8,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 30,
+ "sources": [
+  "https://www.goheung.go.kr/culture/contentsView.do?pageId=culture5 «574석(1층 317·2층 257, 장애인용 10)» · 규모 1,155㎡",
+  "refs/photos/culture02.jpg (군 누리집 김연수실 전경 사진 1장, 2층 앞에서 무대 쪽; EXIF 위치 정보는 지우고 저장)",
+  "https://www.goheung.go.kr/culture/contentsView.do?pageId=culture6 (대관안내 — refs/_rent_page.html)"
+ ],
+ "build_log": [
+  "좌석 생성 574석 (spec seats_total=574)",
+  "라인셋 10개 (배튼 높이 [가정] 10.0m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "앞무대 조명봉(사진의 객석 천장 앞 배튼)",
+   "kind": "light",
+   "z": 0.6,
+   "y": 9.5,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -0.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -1.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -2.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -3.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -4.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -5.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7",
+   "kind": "fly",
+   "z": -6.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8",
+   "kind": "fly",
+   "z": -7.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9",
+   "kind": "fly",
+   "z": -8.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10",
+   "kind": "fly",
+   "z": -9.6,
+   "y": 10.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

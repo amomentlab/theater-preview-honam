@@ -1,0 +1,488 @@
+{
+ "id": "sori_yeonji",
+ "name": "한국소리문화의전당 연지홀 (Sori Arts Center of Jeollabuk-do, Yeonji Hall)",
+ "glb": "venues/sori_yeonji/sori_yeonji.glb",
+ "region": "전북 전주시",
+ "kind": "proscenium",
+ "seats_spec": 666,
+ "seats_built": 666,
+ "fixtures_built": 0,
+ "info": "한국소리문화의전당 연지홀 (Sori Arts Center of Jeollabuk-do, Yeonji Hall) — 조사(spec.json) 기반 자동 생성. 좌석 666석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.4,
+ "screen": [
+  0,
+  2.6,
+  -9.2
+ ],
+ "dims": {
+  "name": "한국소리문화의전당 연지홀 (Sori Arts Center of Jeollabuk-do, Yeonji Hall)",
+  "stageW": 27.0,
+  "stageD": 18.4,
+  "stageH": 1.0,
+  "apronD": 5.65,
+  "proW": 14.2,
+  "proH": 9.0,
+  "houseW": 23.0,
+  "houseD": 18.8,
+  "ceilH": 13.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 23.2,
+ "hang_h": 22.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 33,
+ "sources": [
+  "refs/unzip/연지홀단면도.pdf (도면 축척 표기 없음 — 머리 치수 P~M 19,500 = 322.1pt 로 16.52pt/m [계산], SFL 표고 간격으로 확인)",
+  "refs/unzip/연지홀평면도.pdf («축척 1/150» A3 → 18.9pt/m; 무대 깊이 안전막~뒷벽 18.4m 로 확인)",
+  "refs/연지홀좌석a3.pdf (객석배치안내: 1층 가·나·다 159·159·159 = 477, 2층 65·59·65 = 189, 의자 번호를 눈으로 셈)",
+  "refs/연지홀_06_무대기계시설내역.pdf",
+  "refs/yeon_02_1.pdf",
+  "https://www.sori21.co.kr/site/1/menu/36/content/22",
+  "조사표_jeonbuk.md #2"
+ ],
+ "build_log": [
+  "좌석 생성 666석 (spec seats_total=666)",
+  "라인셋 31개 (배튼 높이 [가정] 11.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Proscenium Bridge",
+   "kind": "light",
+   "z": -1.92,
+   "y": 22.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Top Light No.1",
+   "kind": "light",
+   "z": -5.06,
+   "y": 22.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Top Light No.2",
+   "kind": "light",
+   "z": -9.52,
+   "y": 22.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Top Light No.3",
+   "kind": "light",
+   "z": -13.99,
+   "y": 22.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Horizont Light",
+   "kind": "light",
+   "z": -15.05,
+   "y": 22.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Set Batten No.1",
+   "kind": "fly",
+   "z": -0.63,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.2",
+   "kind": "fly",
+   "z": -2.08,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.3",
+   "kind": "fly",
+   "z": -2.43,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.4",
+   "kind": "fly",
+   "z": -3.22,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.5",
+   "kind": "fly",
+   "z": -3.49,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.6",
+   "kind": "fly",
+   "z": -5.52,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.7",
+   "kind": "fly",
+   "z": -5.87,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.8",
+   "kind": "fly",
+   "z": -6.05,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.9",
+   "kind": "fly",
+   "z": -6.4,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.10",
+   "kind": "fly",
+   "z": -6.66,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.11",
+   "kind": "fly",
+   "z": -6.98,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.12",
+   "kind": "fly",
+   "z": -7.24,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Head Curtain No.2",
+   "kind": "fly",
+   "z": -8.57,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.14",
+   "kind": "fly",
+   "z": -10.02,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.15",
+   "kind": "fly",
+   "z": -10.21,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.16",
+   "kind": "fly",
+   "z": -10.81,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.17",
+   "kind": "fly",
+   "z": -11.08,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.18",
+   "kind": "fly",
+   "z": -11.34,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.19",
+   "kind": "fly",
+   "z": -11.69,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.20",
+   "kind": "fly",
+   "z": -12.01,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.21",
+   "kind": "fly",
+   "z": -12.8,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.22",
+   "kind": "fly",
+   "z": -13.2,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Head Curtain No.3",
+   "kind": "fly",
+   "z": -14.39,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.25",
+   "kind": "fly",
+   "z": -15.39,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.26",
+   "kind": "fly",
+   "z": -15.92,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -18.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.4,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 6.4,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

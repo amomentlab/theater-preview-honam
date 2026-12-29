@@ -1,0 +1,385 @@
+{
+ "id": "jeonju_hanbyeok_hall",
+ "name": "전주한벽문화관 한벽공연장 (Jeonju Hanbyeok Cultural Center Concert Hall)",
+ "glb": "venues/jeonju_hanbyeok_hall/jeonju_hanbyeok_hall.glb",
+ "region": "전북 전주시",
+ "kind": "proscenium",
+ "seats_spec": 230,
+ "seats_built": 230,
+ "fixtures_built": 0,
+ "info": "전주한벽문화관 한벽공연장 (Jeonju Hanbyeok Cultural Center Concert Hall) — 조사(spec.json) 기반 자동 생성. 좌석 230석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 153대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.1,
+ "screen": [
+  0,
+  2.48,
+  -2.358
+ ],
+ "dims": {
+  "name": "전주한벽문화관 한벽공연장 (Jeonju Hanbyeok Cultural Center Concert Hall)",
+  "stageW": 17.27,
+  "stageD": 4.72,
+  "stageH": 0.88,
+  "apronD": 5.46,
+  "proW": 9.06,
+  "proH": 5.13,
+  "houseW": 17.5,
+  "houseD": 15.5,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 153,
+ "fit_depth": null,
+ "grid_h": 7.82,
+ "hang_h": 8.29,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 9,
+ "sources": [
+  "refs/kocacadb_report_ALL.json",
+  "refs/kocacadb_filePutCrossSect_HANBYUK-S.pdf (1/100 A3, 28.35pt/m, 2024-12; 영점선 x812 = 라인셋 번호표 01~07·−01~−03 위치를 평면 번호표와 맞춤 [계산])",
+  "refs/kocacadb_filePutFloorplan_HANBYUK-G.pdf (1/100, 영점선 y375)",
+  "refs/kocacadb_MfilePutPDF_diagram-Hanbyuk.pdf",
+  "조사표_jeonbuk.md #6"
+ ],
+ "build_log": [
+  "좌석 생성 230석 (spec seats_total=230)",
+  "라인셋 13개 (배튼 높이 [가정] 7.21m)",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 153"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1(#1 LIGHT BATTEN)",
+   "kind": "light",
+   "z": -0.89,
+   "y": 8.29,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 LIGHT BATTEN)",
+   "kind": "light",
+   "z": -1.57,
+   "y": 8.29,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 LIGHT BATTEN)",
+   "kind": "light",
+   "z": -3.07,
+   "y": 8.29,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명(UPPER CYC. LIGHT)",
+   "kind": "light",
+   "z": -3.55,
+   "y": 8.29,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명(APRON LIGHT)",
+   "kind": "light",
+   "z": 1.13,
+   "y": 8.29,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "롤스크린(ROLL SCREEN)",
+   "kind": "fly",
+   "z": -0.07,
+   "y": 7.207,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "꽃막 1(#1 DRAW CURTAIN)",
+   "kind": "fly",
+   "z": -0.15,
+   "y": 7.207,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 SET BATTEN)",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 7.207,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "꽃막 2 + 머리막",
+   "kind": "fly",
+   "z": -1.95,
+   "y": 7.207,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 SET BATTEN)",
+   "kind": "fly",
+   "z": -4.09,
+   "y": 7.207,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "가림막(COVER CURTAIN)",
+   "kind": "fly",
+   "z": -4.49,
+   "y": 7.207,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(SCREEN)",
+   "kind": "fly",
+   "z": -4.62,
+   "y": 7.207,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -4.716,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.067,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.138,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight - / HF-8 Fresnel Spot Light 1000W",
+   "c": 27,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel Spotlight Selecon / Rama Fresnel 1000W",
+   "c": 10,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel Spotlight EK Lighting / eFresnel ww 220W",
+   "c": 4,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC / Source Four 750W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "PAR Can - / PAR64 1000W",
+   "c": 13,
+   "k": "par"
+  },
+  {
+   "t": "CYC. Light - / 4 Lite Bank 1000W",
+   "c": 4,
+   "k": "cyc"
+  },
+  {
+   "t": "CYC. Light - / Lower Horizont Light(8 Lamp) 4000W",
+   "c": 4,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light Ayrton / Diablo S 550W",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Clay Paky / Mini-B 375W",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Moving Light JB Lighting / Sparx 7-RGBW 350W",
+   "c": 6,
+   "k": "par"
+  },
+  {
+   "t": "Moving Light Clay Paky / Alpha Spot HPE 700 700W",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight Spotlight / Vedette 1200W MSR-HMI 1200W",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Hazer Machine Martin / JEM Compact Hazer Pro 1010W",
+   "c": 1,
+   "k": "haze"
+  },
+  {
+   "t": "Iris -(for Source Four) -W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "GOBO Holder -(for Source Four) -W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "Boom & Stand -(Tri-Roller Stand) -W",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "1:1 - -W",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "Two-per - -W",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "DMX Cable - -W",
+   "c": 20,
+   "k": ""
+  }
+ ]
+}

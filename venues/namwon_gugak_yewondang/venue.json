@@ -1,0 +1,494 @@
+{
+ "id": "namwon_gugak_yewondang",
+ "name": "국립민속국악원 예원당 (National Gugak Center Namwon, Yewondang)",
+ "glb": "venues/namwon_gugak_yewondang/namwon_gugak_yewondang.glb",
+ "region": "전북 남원시",
+ "kind": "proscenium",
+ "seats_spec": 532,
+ "seats_built": 539,
+ "fixtures_built": 0,
+ "info": "국립민속국악원 예원당 (National Gugak Center Namwon, Yewondang) — 조사(spec.json) 기반 자동 생성. 좌석 539석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  2.42,
+  -5.0
+ ],
+ "dims": {
+  "name": "국립민속국악원 예원당 (National Gugak Center Namwon, Yewondang)",
+  "stageW": 16.0,
+  "stageD": 10.0,
+  "stageH": 0.82,
+  "apronD": 2.0,
+  "proW": 16.0,
+  "proH": 6.3,
+  "houseW": 25.7,
+  "houseD": 27.3,
+  "ceilH": 11.0,
+  "stageX": [
+   -15.0,
+   15.0
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 15.0,
+ "hang_h": 15.82,
+ "assumed_keys": [],
+ "assumption_count": 5,
+ "sources": [
+  "refs/2025yewon.pdf («국립민속국악원 공연장(예원당) 무대도면 2025. 02.», 축척 1/300(A3) → 9.449pt/m)",
+  "refs/2025tech.hwp («무대기술 안내자료 2025. 1.»: 프로시니엄 «16m(W) × 6.3m(H)», 주무대 «16m(W) × 12m(D) Apron ~ Cyclorama», 측무대 «7m(W) × 10m(D)», 에이프런 «16m(W) × 2m(D) × 0.82m(H)», 무대바닥~그리드 «15m(H)», 오케스트라 반주석 «16m(W) × 5m(D)», 객석 «총 532석(일반 526석, 장애인 6석)», 무대기계 제원표)",
+  "refs/yewon_do.jpg",
+  "https://namwon.gugak.go.kr/site/viewmenu/viewMenu.do?menuCd=A0508",
+  "조사표_jeonbuk.md #38"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 16.0 (spec) · 날개 바깥 x -15.0 ~ 15.0 (프로시니엄 16.0 + 날개 7.0/7.0)",
+  "피트 16.0×5.0 아래 2.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 539석 (spec seats_total=532)",
+  "라인셋 27개 (배튼 높이 [가정] 8.32m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Ceiling Light #1",
+   "kind": "light",
+   "z": 11.87,
+   "y": 8.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Ceiling Light #2",
+   "kind": "light",
+   "z": 6.82,
+   "y": 8.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Apron Top Light",
+   "kind": "light",
+   "z": 1.58,
+   "y": 8.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "보더 #1(Border Light)",
+   "kind": "light",
+   "z": -1.88,
+   "y": 9.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "써스 #1(Suspension Light)",
+   "kind": "light",
+   "z": -2.4,
+   "y": 9.32,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "보더 #2(Border Light)",
+   "kind": "light",
+   "z": -4.95,
+   "y": 9.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "써스 #2(Suspension Light)",
+   "kind": "light",
+   "z": -5.38,
+   "y": 9.32,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "써스 #3(Suspension Light)",
+   "kind": "light",
+   "z": -7.88,
+   "y": 9.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "배경조명 #1(Upper Light)",
+   "kind": "light",
+   "z": -8.31,
+   "y": 9.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막(Safety Curtain)",
+   "kind": "fly",
+   "z": -0.48,
+   "y": 8.32,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "현수막 걸이대(Placard)",
+   "kind": "fly",
+   "z": -0.68,
+   "y": 8.32,
+   "x0": -9.35,
+   "x1": 9.35,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #0",
+   "kind": "fly",
+   "z": -1.07,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #1",
+   "kind": "fly",
+   "z": -1.3,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #2",
+   "kind": "fly",
+   "z": -1.61,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #3",
+   "kind": "fly",
+   "z": -3.04,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #4",
+   "kind": "fly",
+   "z": -3.45,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #5",
+   "kind": "fly",
+   "z": -3.77,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #6",
+   "kind": "fly",
+   "z": -4.12,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #7",
+   "kind": "fly",
+   "z": -4.5,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #8",
+   "kind": "fly",
+   "z": -5.77,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #9",
+   "kind": "fly",
+   "z": -6.25,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #10",
+   "kind": "fly",
+   "z": -6.55,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #11",
+   "kind": "fly",
+   "z": -6.76,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #12",
+   "kind": "fly",
+   "z": -7.22,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #13",
+   "kind": "fly",
+   "z": -7.41,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #14",
+   "kind": "fly",
+   "z": -8.67,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #15",
+   "kind": "fly",
+   "z": -8.96,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #16",
+   "kind": "fly",
+   "z": -9.27,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치 걸이대 #17",
+   "kind": "fly",
+   "z": -9.5,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Horizont Curtain)",
+   "kind": "fly",
+   "z": -9.74,
+   "y": 8.32,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

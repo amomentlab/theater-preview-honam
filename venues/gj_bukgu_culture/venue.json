@@ -1,0 +1,401 @@
+{
+ "id": "gj_bukgu_culture",
+ "name": "광주 북구문화센터 공연장 (Buk-gu Culture Center Concert Hall)",
+ "glb": "venues/gj_bukgu_culture/gj_bukgu_culture.glb",
+ "region": "광주 북구",
+ "kind": "proscenium",
+ "seats_spec": 360,
+ "seats_built": 360,
+ "fixtures_built": 0,
+ "info": "광주 북구문화센터 공연장 (Buk-gu Culture Center Concert Hall) — 조사(spec.json) 기반 자동 생성. 좌석 360석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 81대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.035,
+  -4.1025
+ ],
+ "dims": {
+  "name": "광주 북구문화센터 공연장 (Buk-gu Culture Center Concert Hall)",
+  "stageW": 19.26,
+  "stageD": 8.21,
+  "stageH": 0.43,
+  "apronD": 1.42,
+  "proW": 14.28,
+  "proH": 6.29,
+  "houseW": 20.0,
+  "houseD": 17.22,
+  "ceilH": 9.0,
+  "stageX": [
+   -9.37,
+   9.89
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 81,
+ "fit_depth": null,
+ "grid_h": 12.54,
+ "hang_h": 11.7,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 7,
+ "sources": [
+  "refs/kocacadb_report_ALL.json (한문연 극장기술정보DB theaId 2026-010)",
+  "refs/kocacadb_filePutCrossSect_BUKGU-S.pdf (2025-11-21판 단면, A2 1/100 을 A3 쪽에 → 20.04pt/m; 무대 단 0.435m = 8.7pt 로 확인 [계산]. 무대 앞끝 x671.5pt + kc 무대앞선 1.42m = 영점선 x700pt; 래스터 윤곽으로 단 판독)",
+  "refs/bukgu_좌석배치도.png (누리집 객석배치도: 가 90·나 180·다 90 = 360 + 휠체어 2)",
+  "refs/kocacadb_filePutFloorplan_BUKGU-G.pdf",
+  "refs/unzip/극장기술정보_북구문화센터-공연장.pdf (공단 배포 18쪽 기술정보 — kc 와 같은 값)",
+  "refs/kocacadb_MfilePutPDF_diagram-Buk-gu.pdf"
+ ],
+ "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -9.37 ~ 9.89 (프로시니엄 14.276 + 하수 2.231 / 상수 2.751)",
+  "좌석 생성 360석 (spec seats_total=360)",
+  "라인셋 19개 (배튼 높이 [가정] 7.93m)",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 81"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -0.884,
+   "y": 11.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -3.575,
+   "y": 11.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -5.852,
+   "y": 11.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 + 머리막 2 (Upper CYC. Light + #2 House Border)",
+   "kind": "light",
+   "z": -6.59,
+   "y": 11.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -0.198,
+   "y": 7.93,
+   "x0": -8.05,
+   "x1": 8.05,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -1.233,
+   "y": 7.93,
+   "x0": -6.815,
+   "x1": 6.815,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -1.532,
+   "y": 7.93,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -1.96,
+   "y": 7.93,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "롤스크린(Roll Screen)",
+   "kind": "fly",
+   "z": -2.34,
+   "y": 7.93,
+   "x0": -6.985,
+   "x1": 6.985,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2 + 머리막 1(#2 Draw Curtain + #1 House Border)",
+   "kind": "fly",
+   "z": -2.935,
+   "y": 7.93,
+   "x0": -8.05,
+   "x1": 8.05,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -3.255,
+   "y": 7.93,
+   "x0": -5.01,
+   "x1": 5.01,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -4.146,
+   "y": 7.93,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -4.67,
+   "y": 7.93,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후면음향반사판(Acoustical Shell-Back Wall)",
+   "kind": "fly",
+   "z": -5.26,
+   "y": 7.93,
+   "x0": -5.01,
+   "x1": 5.01,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -5.52,
+   "y": 7.93,
+   "x0": -8.05,
+   "x1": 8.05,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "태극기봉(Flag Batten)",
+   "kind": "fly",
+   "z": -7.265,
+   "y": 7.93,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "가림막(Cover Curtain)",
+   "kind": "fly",
+   "z": -7.67,
+   "y": 7.93,
+   "x0": -8.05,
+   "x1": 8.05,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -7.865,
+   "y": 7.93,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.205,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 2.231,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 2.751,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight Robe / ParFect 150 220W",
+   "c": 24,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel Spotlight Robe / ParFect S1 150W",
+   "c": 12,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS JEG / LED Profile Spot 200 250W",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light Acme / Dotline180 240W",
+   "c": 16,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light Robe / Spiider 600W",
+   "c": 6,
+   "k": "mvw"
+  },
+  {
+   "t": "Moving Light Robe / ESPRiTE LS800 950W",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight Robe/ BMFL FollowSpot 2000W",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Iris (for LED Profile Spot) -W",
+   "c": 8,
+   "k": ""
+  }
+ ]
+}

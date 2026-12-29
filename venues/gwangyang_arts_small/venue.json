@@ -1,0 +1,153 @@
+{
+ "id": "gwangyang_arts_small",
+ "name": "광양시문화예술회관 소공연장 (Gwangyang Culture & Art Center Small Hall)",
+ "glb": "venues/gwangyang_arts_small/gwangyang_arts_small.glb",
+ "region": "전남 광양시",
+ "kind": "blackbox",
+ "seats_spec": 189,
+ "seats_built": 189,
+ "fixtures_built": 0,
+ "info": "광양시문화예술회관 소공연장 (Gwangyang Culture & Art Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 189석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.9,
+ "screen": [
+  0,
+  2.2,
+  -1.7
+ ],
+ "dims": {
+  "name": "광양시문화예술회관 소공연장 (Gwangyang Culture & Art Center Small Hall)",
+  "stageW": 9.8,
+  "stageD": 3.4,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 9.8,
+  "proH": 5.5,
+  "houseW": 10.0,
+  "houseD": 12.9,
+  "ceilH": 5.5,
+  "roomD": 3.43
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 5.0,
+ "hang_h": 5.6,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 10,
+ "sources": [
+  "refs/gwangyang_좌석배치도_소공연장.jpg (누리집 관람석 안내도: 가 93·나 96 = 189, 무대 폭 약 400px = 9.8m 로 축척 40.8px/m [계산])",
+  "https://gwangyang.go.kr/art/menu.es?mid=a80502000000 «189석 · 무대 33㎡ (길이 9.8m × 폭 3.4m)»"
+ ],
+ "build_log": [
+  "좌석 생성 189석 (spec seats_total=189)",
+  "라인셋 0개 (배튼 높이 [가정] 5.6m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -2.5,
+   "y": 5.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -0.5,
+   "y": 5.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": 1.5,
+   "y": 5.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -3.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

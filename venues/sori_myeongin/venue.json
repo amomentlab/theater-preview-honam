@@ -1,0 +1,326 @@
+{
+ "id": "sori_myeongin",
+ "name": "한국소리문화의전당 명인홀 (Sori Arts Center of Jeollabuk-do, Myeongin Hall)",
+ "glb": "venues/sori_myeongin/sori_myeongin.glb",
+ "region": "전북 전주시",
+ "kind": "proscenium",
+ "seats_spec": 206,
+ "seats_built": 206,
+ "fixtures_built": 0,
+ "info": "한국소리문화의전당 명인홀 (Sori Arts Center of Jeollabuk-do, Myeongin Hall) — 조사(spec.json) 기반 자동 생성. 좌석 206석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -4.55
+ ],
+ "dims": {
+  "name": "한국소리문화의전당 명인홀 (Sori Arts Center of Jeollabuk-do, Myeongin Hall)",
+  "stageW": 15.4,
+  "stageD": 9.1,
+  "stageH": 0.8,
+  "apronD": 0.0,
+  "proW": 12.96,
+  "proH": 7.0,
+  "houseW": 17.0,
+  "houseD": 12.5,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 10.5,
+ "hang_h": 9.8,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 16,
+ "sources": [
+  "refs/unzip/명인홀평면도_140115수정.pdf («1/100» A3 를 레터 쪽에 축소 — 무대 바닥 격자 0.25m = 4.9pt 로 19.6pt/m [계산], 무대 폭 301.8pt = 15.4m 와 바텐 15,000L 이 맞음; «프로세늄 아치: 12,960 x 7,000»)",
+  "refs/unzip/명인홀단면도_140115수정.pdf (무대 단면만 — 객석 단면 없음)",
+  "refs/명인홀좌석a3.pdf (객석배치안내: 1층 가·나 90·90, 2층 가·나 13·13 = 206; 10석 구역 폭을 0.52m×10 으로 두면 23.5px/m 축척 [계산])",
+  "refs/myeo_02_1.pdf",
+  "https://www.sori21.co.kr/site/1/menu/37/content/23",
+  "조사표_jeonbuk.md #3"
+ ],
+ "build_log": [
+  "피트 10.7×3.5 아래 1.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 206석 (spec seats_total=206)",
+  "라인셋 15개 (배튼 높이 [가정] 9.0m)",
+  "걸이 Apron Light Batten 높이 9.8 → 8.8 (객석 천장 9.00m(spec house.ceiling_height)−0.2)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Apron Light Batten",
+   "kind": "light",
+   "z": 0.56,
+   "y": 8.8,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 9.8,
+   "clamp_by": "객석 천장 9.00m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "Top Light No.1",
+   "kind": "light",
+   "z": -1.37,
+   "y": 9.8,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Top Light No.2",
+   "kind": "light",
+   "z": -3.7,
+   "y": 9.8,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Top Light No.3",
+   "kind": "light",
+   "z": -5.6,
+   "y": 9.8,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Horizont Light",
+   "kind": "light",
+   "z": -6.66,
+   "y": 9.8,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Set Batten No.1",
+   "kind": "fly",
+   "z": -0.94,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.2",
+   "kind": "fly",
+   "z": -2.6,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.3",
+   "kind": "fly",
+   "z": -2.89,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.4",
+   "kind": "fly",
+   "z": -5.4,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.5",
+   "kind": "fly",
+   "z": -5.76,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set Batten No.6",
+   "kind": "fly",
+   "z": -7.45,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Draw Curtain No.1",
+   "kind": "fly",
+   "z": -0.67,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Draw Curtain No.2",
+   "kind": "fly",
+   "z": -3.2,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Draw Curtain No.3",
+   "kind": "fly",
+   "z": -7.27,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Horizont Curtain",
+   "kind": "fly",
+   "z": -8.01,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.1,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.22,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 1.22,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

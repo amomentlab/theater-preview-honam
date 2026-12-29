@@ -1,0 +1,321 @@
+{
+ "id": "yeulmaru_small",
+ "name": "GS칼텍스 예울마루 소극장 (GS Caltex Yeulmaru Small Theater)",
+ "glb": "venues/yeulmaru_small/yeulmaru_small.glb",
+ "region": "전남 여수시",
+ "kind": "blackbox",
+ "seats_spec": 302,
+ "seats_built": 302,
+ "fixtures_built": 0,
+ "info": "GS칼텍스 예울마루 소극장 (GS Caltex Yeulmaru Small Theater) — 조사(spec.json) 기반 자동 생성. 좌석 302석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.2,
+ "screen": [
+  0,
+  2.29,
+  -4.5
+ ],
+ "dims": {
+  "name": "GS칼텍스 예울마루 소극장 (GS Caltex Yeulmaru Small Theater)",
+  "stageW": 14.4,
+  "stageD": 9.0,
+  "stageH": 0.69,
+  "apronD": 0.0,
+  "proW": 14.4,
+  "proH": 10.02,
+  "houseW": 13.8,
+  "houseD": 17.25,
+  "ceilH": 10.02,
+  "roomD": 9.62
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 8.11,
+ "hang_h": 8.11,
+ "assumed_keys": [],
+ "assumption_count": 4,
+ "sources": [
+  "refs/unzip/2_예울마루_소극장_단면도20151009-Model.pdf (벡터, 치수 «30000» = 692pt → 23.07pt/m, «14100» 높이 325pt 로 확인 [계산]; 무대 앞끝 x592pt = z0, 객석 앞 바닥 y514.2pt = y0)",
+  "refs/unzip/2_예울마루_소극장_평면도20151009-Model.pdf (벡터, 같은 축척; 파이프그리드 1,500 간격 «10500»×7칸, 홀 안벽 사이 y215~548pt = 14.4m [판독])",
+  "refs/unzip/무대운영 기술자료_250805.xlsx «<소극장> 전체무대 폭 18m 깊이 9m · 주무대 13.7m(min)~18m(max)×9m · 파이프 그리드(고정 전환 배턴 없음)»",
+  "refs/unzip/*.dwg (같은 도면 원본, 안 씀)"
+ ],
+ "build_log": [
+  "좌석 생성 302석 (spec seats_total=302)",
+  "라인셋 0개 (배튼 높이 [가정] 8.11m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "파이프그리드 가로 1",
+   "kind": "light",
+   "z": -8.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 2",
+   "kind": "light",
+   "z": -6.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 3",
+   "kind": "light",
+   "z": -5.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 4",
+   "kind": "light",
+   "z": -3.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 5",
+   "kind": "light",
+   "z": -2.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 6",
+   "kind": "light",
+   "z": -0.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 7",
+   "kind": "light",
+   "z": 0.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 8",
+   "kind": "light",
+   "z": 2.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 9",
+   "kind": "light",
+   "z": 3.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 10",
+   "kind": "light",
+   "z": 5.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 11",
+   "kind": "light",
+   "z": 6.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 12",
+   "kind": "light",
+   "z": 8.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 13",
+   "kind": "light",
+   "z": 9.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 14",
+   "kind": "light",
+   "z": 11.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 15",
+   "kind": "light",
+   "z": 12.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 16",
+   "kind": "light",
+   "z": 14.25,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 17",
+   "kind": "light",
+   "z": 15.75,
+   "y": 8.11,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -9.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

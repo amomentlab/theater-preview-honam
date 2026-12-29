@@ -1,0 +1,477 @@
+{
+ "id": "jeonju_deokjin_arts",
+ "name": "전주덕진예술회관 공연장 (Jeonju Deokjin Arts Hall)",
+ "glb": "venues/jeonju_deokjin_arts/jeonju_deokjin_arts.glb",
+ "region": "전북 전주시",
+ "kind": "proscenium",
+ "seats_spec": 494,
+ "seats_built": 494,
+ "fixtures_built": 0,
+ "info": "전주덕진예술회관 공연장 (Jeonju Deokjin Arts Hall) — 조사(spec.json) 기반 자동 생성. 좌석 494석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 293대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.4,
+ "screen": [
+  0,
+  2.74,
+  -3.155
+ ],
+ "dims": {
+  "name": "전주덕진예술회관 공연장 (Jeonju Deokjin Arts Hall)",
+  "stageW": 19.04,
+  "stageD": 6.31,
+  "stageH": 1.14,
+  "apronD": 4.69,
+  "proW": 15.08,
+  "proH": 5.94,
+  "houseW": 24.0,
+  "houseD": 16.9,
+  "ceilH": 10.0,
+  "stageX": [
+   -11.51,
+   11.52
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 293,
+ "fit_depth": 5.658,
+ "grid_h": 13.7,
+ "hang_h": 11.27,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 18,
+ "sources": [
+  "refs/kocacadb_report_ALL.json",
+  "refs/kocacadb_filePutCrossSect_DEOKJIN_section.pdf (A2 1/100 을 A3 에 축소 → 20.19pt/m: 무대 앞끝 x674.5 ~ 무대탑 뒷벽 x896.7 = keyList 4,690+6,310 [계산], 영점선 x769.3 = 무대 바닥선 끊김점과 일치)",
+  "refs/kocacadb_filePutFloorplan_DEOKJIN_ground.pdf (같은 축척, 영점선 y427pt)",
+  "refs/kocacadb_MfilePutPDF_diagram-deokjin.pdf",
+  "조사표_jeonbuk.md #5"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 19.04 (spec) · 날개 바깥 x -11.51 ~ 11.52 (프로시니엄 15.08 + 날개 3.97/3.98)",
+  "좌석 생성 494석 (spec seats_total=494)",
+  "라인셋 17개 (배튼 높이 [가정] 8.28m)",
+  "[가정] 조명사다리 1(#1 Lighting Ladder-Right) 높이 없음 → 8.28m",
+  "[가정] 조명사다리 2(#2 Lighting Ladder-Left) 높이 없음 → 8.28m",
+  "[가정] 조명사다리 3(#3 Lighting Ladder-Right) 높이 없음 → 8.28m",
+  "[가정] 조명사다리 4(#4 Lighting Ladder-Left) 높이 없음 → 8.28m",
+  "[가정] 앞무대조명(Apron Light) 높이 없음 → 8.28m",
+  "[가정] 조명봉 1(#1 Light Batten) 높이 없음 → 8.28m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 293"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -1.436,
+   "y": 11.27,
+   "x0": -6.88,
+   "x1": 6.88,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -3.037,
+   "y": 11.27,
+   "x0": -6.86,
+   "x1": 6.86,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 + 머리막(Sky CYC. Light + House Border)",
+   "kind": "light",
+   "z": -4.747,
+   "y": 11.27,
+   "x0": -7.11,
+   "x1": 7.11,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 1(#1 Lighting Ladder-Right)",
+   "kind": "light",
+   "z": -1.069,
+   "y": 8.28,
+   "x0": -8.89,
+   "x1": -7.84,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 2(#2 Lighting Ladder-Left)",
+   "kind": "light",
+   "z": -1.168,
+   "y": 8.28,
+   "x0": 7.84,
+   "x1": 8.89,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 3(#3 Lighting Ladder-Right)",
+   "kind": "light",
+   "z": -3.133,
+   "y": 8.28,
+   "x0": -8.89,
+   "x1": -7.84,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 4(#4 Lighting Ladder-Left)",
+   "kind": "light",
+   "z": -3.22,
+   "y": 8.28,
+   "x0": 7.84,
+   "x1": 8.89,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 3.829,
+   "y": 8.28,
+   "x0": -6.01,
+   "x1": 6.01,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": 1.978,
+   "y": 8.28,
+   "x0": -7.175,
+   "x1": 7.175,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -0.554,
+   "y": 8.28,
+   "x0": -5.995,
+   "x1": 5.995,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -1.09,
+   "y": 8.28,
+   "x0": -6.89,
+   "x1": 6.89,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -1.797,
+   "y": 8.28,
+   "x0": -7.22,
+   "x1": 7.22,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -2.325,
+   "y": 8.28,
+   "x0": -6.9,
+   "x1": 6.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -2.67,
+   "y": 8.28,
+   "x0": -6.725,
+   "x1": 6.725,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -3.576,
+   "y": 8.28,
+   "x0": -5.62,
+   "x1": 5.62,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -4.282,
+   "y": 8.28,
+   "x0": -6.94,
+   "x1": 6.94,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후면음향반사판(Acoustical Shell-Back Wall)",
+   "kind": "fly",
+   "z": -5.177,
+   "y": 8.28,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -5.449,
+   "y": 8.28,
+   "x0": -7.085,
+   "x1": 7.085,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -5.658,
+   "y": 8.28,
+   "x0": -7.55,
+   "x1": 7.55,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -5.658,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.97,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.98,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano Convex Spotlight YoungHwa / Spotlight 1000W",
+   "c": 42,
+   "k": ""
+  },
+  {
+   "t": "Fresnel Spotlight YoungHwa / Spotlight 1000W",
+   "c": 47,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC / Source Four 575W",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Colortran / 5/50 Series 1000W",
+   "c": 21,
+   "k": "ers"
+  },
+  {
+   "t": "ERS 太阳 / 3S-CDX-02 750W",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ETC / Source Four Zoom 750W",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light YoungHwa / Horizont Light 500W",
+   "c": 48,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light Martin / Mac Quantum Wash 1020W",
+   "c": 9,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight Ushio / XPS-1003 SR 990W",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "PAR Light - / PAR64 CP61 1000W",
+   "c": 14,
+   "k": "par"
+  },
+  {
+   "t": "PAR Light YoungHwa / PAR46 28V 250W",
+   "c": 24,
+   "k": "par"
+  },
+  {
+   "t": "Strobe YoungHwa / Strobo 1500 1500W",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "Fog Machine Martin / Jem ZR20 MKⅡ 1500W",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Iris ETC / - -W",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "GOBO Holder Colortran / - -W",
+   "c": 17,
+   "k": ""
+  },
+  {
+   "t": "GOBO Holder ETC / - -W",
+   "c": 32,
+   "k": ""
+  },
+  {
+   "t": "Boom & Stand - (Boom base type) -W",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Boom & Stand - (Tri-base type) -W",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Movable Light Tower - -W",
+   "c": 4,
+   "k": ""
+  }
+ ]
+}

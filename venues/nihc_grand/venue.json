@@ -1,0 +1,630 @@
+{
+ "id": "nihc_grand",
+ "name": "국립무형유산원 얼쑤마루 대공연장 (National Intangible Heritage Center, Eolssumaru Grand Theater)",
+ "glb": "venues/nihc_grand/nihc_grand.glb",
+ "region": "전북 전주시",
+ "kind": "proscenium",
+ "seats_spec": 398,
+ "seats_built": 398,
+ "fixtures_built": 0,
+ "info": "국립무형유산원 얼쑤마루 대공연장 (National Intangible Heritage Center, Eolssumaru Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 398석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.4,
+ "screen": [
+  0,
+  2.6,
+  -8.5
+ ],
+ "dims": {
+  "name": "국립무형유산원 얼쑤마루 대공연장 (National Intangible Heritage Center, Eolssumaru Grand Theater)",
+  "stageW": 20.3,
+  "stageD": 17.0,
+  "stageH": 1.0,
+  "apronD": 0.8,
+  "proW": 13.0,
+  "proH": 8.0,
+  "houseW": 23.4,
+  "houseD": 19.4,
+  "ceilH": 12.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 19.0,
+ "hang_h": 18.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 61,
+ "sources": [
+  "refs/hall_lg04.pdf («대공연장 평면도 1/100» A1 을 A3 에; 그리드 «7,800» = 111pt → 14.25pt/m [계산]; «13,000»(프로시니엄 폭 자리)·«17,000»(무대 깊이)·범례 43항목)",
+  "refs/hall_lg01.pdf (대공연장 좌석배치도: A 107 + B 122 + C 101 = 330, OP 64, 휠체어 4 = 398 — 의자 번호를 눈으로 셈)",
+  "refs/공연시설 사용 안내.hwp",
+  "refs/page_1-4_facimg1_1.jpg",
+  "https://www.nihc.go.kr/index.9is?contentUid=ff8080816f40a80f016f7edc555c0dcd",
+  "조사표_jeonbuk.md #7"
+ ],
+ "build_log": [
+  "좌석 생성 398석 (spec seats_total=398)",
+  "라인셋 43개 (배튼 높이 [가정] 10.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 #1",
+   "kind": "light",
+   "z": -6.32,
+   "y": 17.0,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 #2",
+   "kind": "light",
+   "z": -8.77,
+   "y": 17.0,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 #3",
+   "kind": "light",
+   "z": -11.23,
+   "y": 17.0,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 #4",
+   "kind": "light",
+   "z": -13.33,
+   "y": 17.0,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상부배경조명기",
+   "kind": "light",
+   "z": -14.04,
+   "y": 17.0,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막",
+   "kind": "fly",
+   "z": -1.05,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "오페라막",
+   "kind": "fly",
+   "z": -1.4,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #1",
+   "kind": "fly",
+   "z": -1.75,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #2",
+   "kind": "fly",
+   "z": -2.11,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "브릿지",
+   "kind": "fly",
+   "z": -2.46,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "브릿지",
+   "kind": "fly",
+   "z": -2.81,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "브릿지",
+   "kind": "fly",
+   "z": -3.16,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #3",
+   "kind": "fly",
+   "z": -3.51,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #4",
+   "kind": "fly",
+   "z": -3.86,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 #1",
+   "kind": "fly",
+   "z": -4.21,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #6",
+   "kind": "fly",
+   "z": -4.56,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #7",
+   "kind": "fly",
+   "z": -4.91,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막",
+   "kind": "fly",
+   "z": -5.26,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #9",
+   "kind": "fly",
+   "z": -5.61,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #10",
+   "kind": "fly",
+   "z": -5.96,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #11",
+   "kind": "fly",
+   "z": -6.67,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #12",
+   "kind": "fly",
+   "z": -7.02,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #13",
+   "kind": "fly",
+   "z": -7.37,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 #2",
+   "kind": "fly",
+   "z": -7.72,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #15",
+   "kind": "fly",
+   "z": -8.07,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #16",
+   "kind": "fly",
+   "z": -8.42,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #17",
+   "kind": "fly",
+   "z": -9.12,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #18",
+   "kind": "fly",
+   "z": -9.47,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #19",
+   "kind": "fly",
+   "z": -9.82,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #20",
+   "kind": "fly",
+   "z": -10.18,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 #3",
+   "kind": "fly",
+   "z": -10.53,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #22",
+   "kind": "fly",
+   "z": -10.88,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #23",
+   "kind": "fly",
+   "z": -11.58,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #24",
+   "kind": "fly",
+   "z": -11.93,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #25",
+   "kind": "fly",
+   "z": -12.28,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #26",
+   "kind": "fly",
+   "z": -12.63,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 #4",
+   "kind": "fly",
+   "z": -12.98,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #28",
+   "kind": "fly",
+   "z": -13.68,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "반사판보관함",
+   "kind": "fly",
+   "z": -14.39,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "반사판보관함",
+   "kind": "fly",
+   "z": -14.74,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치걸이대 #29",
+   "kind": "fly",
+   "z": -15.09,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(흑)",
+   "kind": "fly",
+   "z": -15.44,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(백)",
+   "kind": "fly",
+   "z": -15.79,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -17.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.65,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 3.65,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

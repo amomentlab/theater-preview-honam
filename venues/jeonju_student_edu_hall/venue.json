@@ -1,0 +1,352 @@
+{
+ "id": "jeonju_student_edu_hall",
+ "name": "전주학생교육문화관 공연장 (Jeonju Student Education & Culture Center Hall)",
+ "glb": "venues/jeonju_student_edu_hall/jeonju_student_edu_hall.glb",
+ "region": "전북 전주시",
+ "kind": "proscenium",
+ "seats_spec": 1162,
+ "seats_built": 1162,
+ "fixtures_built": 0,
+ "info": "전주학생교육문화관 공연장 (Jeonju Student Education & Culture Center Hall) — 조사(spec.json) 기반 자동 생성. 좌석 1162석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.4,
+ "screen": [
+  0,
+  2.6,
+  -4.9
+ ],
+ "dims": {
+  "name": "전주학생교육문화관 공연장 (Jeonju Student Education & Culture Center Hall)",
+  "stageW": 23.17,
+  "stageD": 9.8,
+  "stageH": 1.0,
+  "apronD": 0.8,
+  "proW": 14.45,
+  "proH": 7.0,
+  "houseW": 33.0,
+  "houseD": 28.0,
+  "ceilH": 15.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 12.0,
+ "hang_h": 12.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 14,
+ "sources": [
+  "refs/공연장 좌석배치도.PDF («총 1162 · 1층 812석 · 2층 350석 · 장애인석 12석(미포함)»; 구역표 A33 B54 C54 D80 E60 F54 G27 / H39 I57 J78 K104 L78 M57 N37 / O41 P30 Q26 R79 S78 T25 U30 V41 — 구역 안 열은 의자 번호로 셈)",
+  "refs/0002.JPG (무대설비 평면, cm: 무대 폭 «2,317», 막 사이 «1,445», 메인막~호리존트 «980», 걸이대 이름표)",
+  "https://lib.jbe.go.kr/jec/html.do?menu_idx=202",
+  "조사표_jeonbuk.md #11"
+ ],
+ "build_log": [
+  "좌석 생성 1162석 (spec seats_total=1162)",
+  "라인셋 18개 (배튼 높이 [가정] 9.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "1S SUSPENSION",
+   "kind": "light",
+   "z": -1.9,
+   "y": 11.0,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2S SUSPENSION",
+   "kind": "light",
+   "z": -4.92,
+   "y": 11.0,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3S SUSPENSION",
+   "kind": "light",
+   "z": -7.68,
+   "y": 11.0,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LH HORIZONT",
+   "kind": "light",
+   "z": -9.27,
+   "y": 11.0,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 (15M) FLY BATTEN",
+   "kind": "fly",
+   "z": -0.86,
+   "y": 9.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1B BORDER",
+   "kind": "fly",
+   "z": -1.38,
+   "y": 9.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2 (15M) FLY BATTEN",
+   "kind": "fly",
+   "z": -3.15,
+   "y": 9.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3 (15M) FLY BATTEN",
+   "kind": "fly",
+   "z": -3.58,
+   "y": 9.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2B BORDER",
+   "kind": "fly",
+   "z": -4.07,
+   "y": 9.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "4 (13M) FLY BATTEN",
+   "kind": "fly",
+   "z": -4.53,
+   "y": 9.2,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "태극기 FLY BATTEN",
+   "kind": "fly",
+   "z": -5.05,
+   "y": 9.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "5 FLY BATTEN",
+   "kind": "fly",
+   "z": -5.41,
+   "y": 9.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "6 (13M) FLY BATTEN",
+   "kind": "fly",
+   "z": -5.78,
+   "y": 9.2,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3B BORDER",
+   "kind": "fly",
+   "z": -6.61,
+   "y": 9.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "음향반사단 FLY BATTEN",
+   "kind": "fly",
+   "z": -7.06,
+   "y": 9.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영상스크린 FLY BATTEN",
+   "kind": "fly",
+   "z": -8.13,
+   "y": 9.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7 (12M) FLY BATTEN",
+   "kind": "fly",
+   "z": -8.53,
+   "y": 9.2,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "8 (12M) FLY BATTEN",
+   "kind": "fly",
+   "z": -8.9,
+   "y": 9.2,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.8,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.36,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 4.36,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}
